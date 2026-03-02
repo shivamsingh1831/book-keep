@@ -1,0 +1,124 @@
+@use "../../../../Assets/SCSS/main" as *;
+@use "../../../../Assets/SCSS/abstracts/base.scss" as *;
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  justify-content: center;
+  form {
+    width: 100%;
+  }
+
+  &__secondary-actions {
+    width: 100%;
+    margin-top: 0rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__divider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px 0;
+
+    &::before {
+      content: "";
+      top: 50%;
+      width: 100%;
+      position: absolute;
+      height: 2px;
+      background-color: $grey-color-400;
+    }
+
+    &-text {
+      font-size: 12px;
+      padding: 5px 30px;
+      color: $grey-color-500;
+      position: relative;
+      top: -2px;
+      background: $white-color;
+      z-index: 2;
+    }
+  }
+
+  &__forgot-password {
+    margin-bottom: 1rem;
+    background: none;
+    border: none;
+    color: $blue-color-900;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+
+  &__google-signin {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: $white-color;
+    color: $black-color;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: $font-medium;
+    cursor: pointer;
+    gap: 8px;
+    transition: background-color 0.2s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba($grey-color-500, 0.2);
+
+    &:hover {
+      background-color: rgba($blue-color-900, 0.2);
+      border-color: rgba($blue-color-900, 0.1);
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+}
+
+.login-form, .signup-form{
+
+  &__signup-prompt {
+    margin-top: 1rem;
+    font-size: 12px;
+    color: $grey-dark-color-300;
+    text-align: center;
+
+    .login-form__signup-button {
+      background: none;
+      border: none;
+      color: $blue-color-900;
+      cursor: pointer;
+      font-weight: 500;
+      margin-left: 0.25rem;
+      padding: 0;
+      font-size: 12px;
+
+      &:hover {
+        text-decoration: underline;
+      }
+
+      &:focus {
+        outline: none;
+      }
+    }
+  }
+}
+.login-form,
+.signup-form,
+.forgot-password-form{
+  width: 100%;
+}

@@ -1,0 +1,264 @@
+{
+  "CURRENCY_INFO": {
+    "USD": {
+      "localeCode": "en-US",
+      "major": "Dollars",
+      "minor": "Cents"
+    },
+    "CAD": {
+      "localeCode": "en-CA",
+      "major": "Canadian Dollars",
+      "minor": "Cents"
+    },
+    "MXN": {
+      "localeCode": "es-MX",
+      "major": "Pesos",
+      "minor": "Centavos"
+    },
+    "EUR": {
+      "localeCode": "en-EU",
+      "major": "Euros",
+      "minor": "Cents"
+    },
+    "GBP": {
+      "localeCode": "en-GB",
+      "major": "Pounds",
+      "minor": "Pence"
+    },
+    "CHF": {
+      "localeCode": "de-CH",
+      "major": "Francs",
+      "minor": "Rappen"
+    },
+    "NOK": {
+      "localeCode": "nb-NO",
+      "major": "Krone",
+      "minor": "Øre"
+    },
+    "SEK": {
+      "localeCode": "sv-SE",
+      "major": "Krona",
+      "minor": "Öre"
+    },
+    "DKK": {
+      "localeCode": "da-DK",
+      "major": "Krone",
+      "minor": "Øre"
+    },
+    "PLN": {
+      "localeCode": "pl-PL",
+      "major": "Złoty",
+      "minor": "Grosz"
+    },
+    "CZK": {
+      "localeCode": "cs-CZ",
+      "major": "Koruna",
+      "minor": "Haléř"
+    },
+    "HUF": {
+      "localeCode": "hu-HU",
+      "major": "Forint",
+      "minor": "Fillér"
+    },
+    "RON": {
+      "localeCode": "ro-RO",
+      "major": "Leu",
+      "minor": "Ban"
+    },
+    "RUB": {
+      "localeCode": "ru-RU",
+      "major": "Rubles",
+      "minor": "Kopecks"
+    },
+    "INR": {
+      "localeCode": "en-IN",
+      "major": "Rupees",
+      "minor": "Paise"
+    },
+    "CNY": {
+      "localeCode": "zh-CN",
+      "major": "Yuan",
+      "minor": "Fen"
+    },
+    "JPY": {
+      "localeCode": "ja-JP",
+      "major": "Yen",
+      "minor": "Sen"
+    },
+    "KRW": {
+      "localeCode": "ko-KR",
+      "major": "Won",
+      "minor": "Jeon"
+    },
+    "SGD": {
+      "localeCode": "en-SG",
+      "major": "Singapore Dollars",
+      "minor": "Cents"
+    },
+    "MYR": {
+      "localeCode": "ms-MY",
+      "major": "Ringgit",
+      "minor": "Sen"
+    },
+    "THB": {
+      "localeCode": "th-TH",
+      "major": "Baht",
+      "minor": "Satang"
+    },
+    "IDR": {
+      "localeCode": "id-ID",
+      "major": "Rupiah",
+      "minor": "Sen"
+    },
+    "PHP": {
+      "localeCode": "en-PH",
+      "major": "Pesos",
+      "minor": "Centavos"
+    },
+    "VND": {
+      "localeCode": "vi-VN",
+      "major": "Dong",
+      "minor": "Hào"
+    },
+    "AED": {
+      "localeCode": "ar-AE",
+      "major": "Dirhams",
+      "minor": "Fils"
+    },
+    "SAR": {
+      "localeCode": "ar-SA",
+      "major": "Riyals",
+      "minor": "Halala"
+    },
+    "ILS": {
+      "localeCode": "he-IL",
+      "major": "New Shekels",
+      "minor": "Agorot"
+    },
+    "QAR": {
+      "localeCode": "ar-QA",
+      "major": "Riyals",
+      "minor": "Dirhams"
+    },
+    "ZAR": {
+      "localeCode": "en-ZA",
+      "major": "Rand",
+      "minor": "Cents"
+    },
+    "EGP": {
+      "localeCode": "ar-EG",
+      "major": "Pounds",
+      "minor": "Piastres"
+    },
+    "NGN": {
+      "localeCode": "en-NG",
+      "major": "Naira",
+      "minor": "Kobo"
+    },
+    "KES": {
+      "localeCode": "sw-KE",
+      "major": "Shillings",
+      "minor": "Cents"
+    },
+    "MAD": {
+      "localeCode": "ar-MA",
+      "major": "Dirhams",
+      "minor": "Centimes"
+    },
+    "AUD": {
+      "localeCode": "en-AU",
+      "major": "Australian Dollars",
+      "minor": "Cents"
+    },
+    "NZD": {
+      "localeCode": "en-NZ",
+      "major": "New Zealand Dollars",
+      "minor": "Cents"
+    },
+    "BRL": {
+      "localeCode": "pt-BR",
+      "major": "Reais",
+      "minor": "Centavos"
+    },
+    "ARS": {
+      "localeCode": "es-AR",
+      "major": "Pesos",
+      "minor": "Centavos"
+    },
+    "CLP": {
+      "localeCode": "es-CL",
+      "major": "Pesos",
+      "minor": "Centavos"
+    },
+    "COP": {
+      "localeCode": "es-CO",
+      "major": "Pesos",
+      "minor": "Centavos"
+    },
+    "PEN": {
+      "localeCode": "es-PE",
+      "major": "Soles",
+      "minor": "Céntimos"
+    },
+    "TRY": {
+      "localeCode": "tr-TR",
+      "major": "Lira",
+      "minor": "Kuruş"
+    },
+    "IRR": {
+      "localeCode": "fa-IR",
+      "major": "Rial",
+      "minor": "Dinar"
+    },
+    "IQD": {
+      "localeCode": "ar-IQ",
+      "major": "Dinars",
+      "minor": "Fils"
+    },
+    "KWD": {
+      "localeCode": "ar-KW",
+      "major": "Dinars",
+      "minor": "Fils"
+    },
+    "OMR": {
+      "localeCode": "ar-OM",
+      "major": "Rials",
+      "minor": "Baisa"
+    },
+    "BHD": {
+      "localeCode": "ar-BH",
+      "major": "Dinars",
+      "minor": "Fils"
+    },
+    "HKD": {
+      "localeCode": "zh-HK",
+      "major": "Dollars",
+      "minor": "Cents"
+    },
+    "TWD": {
+      "localeCode": "zh-TW",
+      "major": "New Dollars",
+      "minor": "Cents"
+    },
+    "PKR": {
+      "localeCode": "ur-PK",
+      "major": "Rupees",
+      "minor": "Paisa"
+    },
+    "BDT": {
+      "localeCode": "bn-BD",
+      "major": "Taka",
+      "minor": "Poisha"
+    },
+    "LKR": {
+      "localeCode": "si-LK",
+      "major": "Rupees",
+      "minor": "Cents"
+    },
+    "NPR": {
+      "localeCode": "ne-NP",
+      "major": "Rupees",
+      "minor": "Paisa"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+@use "../abstracts/colors" as *;
+
+// Variables
+
+$none: none;
+$unset : unset;
+$initial : initial;
+$default: default;
+
+$sidebar-width : 260px;
+$sidebar-width-mobile : 80px;
+
+$shadow1: 0px 0px 10px rgba($black-color, 0.03);
+$shadow2: 0px 0px 50px rgba($black-color, 0.15);
+
+$box-width: 435px;
+$box-height: 610px;

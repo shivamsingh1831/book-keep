@@ -1,0 +1,82 @@
+@use "../../../Assets/SCSS/abstracts/base.scss" as *;
+
+.sliderWrapper{
+    position: relative;
+  
+    .embla {
+      overflow: hidden;
+      width: 100%;
+    }
+  
+    .embla__container {
+      display: flex;
+      
+    }
+  
+    .embla__slide {
+      position: relative;
+      flex: 0 0 100%;
+      
+      padding: 0 10px;
+      box-sizing: border-box;
+    }
+.slick-dots{
+    position: absolute;
+    bottom: -25px;
+    display: block;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    text-align: center;
+    li {
+        height: 6px;
+        width: auto;
+        display: inline;
+        padding: 0 5px;
+     
+        &.slick-active{
+            width: 32px;
+            button{
+                width: 32px;
+                background: #05f;
+                &:before {
+                    background: #05f;
+                        width: 32px;
+                        opacity: 1;
+                        min-width: 32px;
+                        border-radius: 10px;
+                }
+            }
+        }
+        button {
+            height: 6px;
+            padding: 0;
+            font-size: 0;
+            width: 6px;
+            background: #fff;
+            &::before {
+                background-color: #fff;
+                opacity: 1;
+                width: 7px;
+                height: 6px;
+                border-radius: 10px;
+                content: ""
+            }
+        }
+    }
+}
+.slick-track {
+    display: flex;
+    align-items: flex-end;
+}
+}
+
+.right-panel .right-panel-content {
+    position: relative;
+    z-index: 1;
+    padding: 0rem 3rem 0rem 3rem;
+}
+  
+ 
+

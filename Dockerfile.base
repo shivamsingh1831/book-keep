@@ -1,0 +1,34 @@
+# Dockerfile.base
+FROM python:3.11-slim
+
+EXPOSE 8000
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+
+# System dependencies for ML / image libraries
+RUN apt-get update && apt-get install -y \
+    libgl1 \
+    libglib2.0-0 \
+    libssl-dev \
+    libffi-dev \
+    libsm6 \
+    libxext6 \
+    libxrender1 \
+    libxcb1 \
+    && rm -rf /var/lib/apt/lists/*
+
+# Create non-root user early
+RUN adduser --disabled-password --gecos "" appuser
+
+#
+# Copy and install heavy dependencies
+COPY Book_Keep_Backend/requirements-heavy.txt .
+
+RUN pip install --upgrade pip \
+    && pip install -r requirements-heavy.txt
+
+# Switch to appuser (executables like gunicorn now globally available)
+
+WORKDIR /app
+USER appuser

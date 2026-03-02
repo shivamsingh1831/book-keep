@@ -1,0 +1,57 @@
+@use "../../../../Assets/SCSS/main" as *;
+@use "../../../../Assets/SCSS/abstracts/base.scss" as *;
+
+.verify-email {
+    text-align: center;
+    padding: 0rem;
+    max-width: 440px;
+    margin: 0 auto;
+  
+    &__title {
+      font-size: 24px;
+      font-weight: $font-medium;
+      margin-bottom: 1rem;
+    }
+  
+    &__description {
+      font-size: 14px;
+      color: $grey-color;
+      margin-bottom: 25px;
+      line-height: 1.5;
+    }
+  
+    &__resend-button {
+      display: block;
+      width: 100%;
+      padding: 0.75rem;
+      min-height: 50px;
+      background-color: $blue-color-900;
+      color: $white-color;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-bottom: 10px;
+  
+      &:hover {
+        background-color: $blue-color-800;
+      }
+  
+      &:active {
+        transform: scale(0.99);
+      }
+    }
+  
+    &__back-button {
+      background: none;
+      border: none;
+      color: $black-color;
+      font-size: 12px;
+      cursor: pointer;
+  
+      &:hover {
+        color: $blue-dark-600;
+      }
+    }
+  }
+  

@@ -1,0 +1,18 @@
+{
+  "name": "invoice-validator-frontend-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "prepare": "husky install",
+  "scripts": {
+    "install:frontend": "cd Booke_Keep_Frontend && npm install",
+    "start:frontend": "cd Booke_Keep_Frontend && npm run start:dev",
+    "setup:backend": "python setup.py",
+    "setup:frontend": "concurrently \"npm run install:frontend\"  \"npm run start:frontend\""
+  },
+  "dependencies": {
+    "@types/jszip": "^3.4.0",
+    "concurrently": "^9.1.2",
+    "husky": "^8.0.0",
+    "react-resizable-panels": "^3.0.3"
+  }
+}

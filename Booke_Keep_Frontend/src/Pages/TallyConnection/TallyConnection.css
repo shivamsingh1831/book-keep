@@ -1,0 +1,131 @@
+ .tally-navbar{
+    width:100%;
+    height:66px;
+    background-color:black;
+    margin-bottom:50px;
+   }
+   .tally{
+    display: flex;
+    width: 80%;
+    justify-content: start;
+    gap: 7%;
+   }
+   .tally h2{
+    margin: 0;
+    margin-bottom: 14px;
+    color: #645c5c;
+   }
+   .tally-info{
+    color: #423939;
+    display: flex;
+        margin-left: 25%;
+        margin-right: 25%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        
+
+   }
+   .tally-info h1{
+    margin-bottom:0px;
+    font-weight:600;
+   }
+   .error h4{
+    margin-bottom:3%;
+    font-weight:600;
+   }
+   .tally-input{
+    width: 330px;
+    height: 27px;
+    border-radius: 5px;
+   padding-left:10px;
+    font-size: 1rem;
+    color:#0a0a0a;
+   }
+   .tally-heading h3{
+    margin: bottom 1px;
+  }
+   .tally-edit-info{
+    display: flex;
+    justify-content: end;
+    align-items: end;
+  }
+  .tally-edit-info button{
+    cursor: pointer;
+    display: flex;
+        height: 27px;
+        width: 73px;
+        font-size: 1rem;
+        background-color: white;
+        padding: 15px;
+        align-items: center;
+        justify-content: center;
+        border-radius: 5px;
+        border: 2px solid #3a8ad3;
+        color: #3a8ad3;
+      }
+      .connection-error{
+        background-color: pink;
+        display: flex;
+        color:brown;
+       border-radius:8px;
+       width: 87%;
+        justify-content: space-between;
+        margin: 1% 0 1% 0;
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+      .tally-company-name{
+        display: flex;
+            gap: 5%;
+      }
+      .tally-company-name button{
+        display: flex;
+        width: 64px;
+        height: 32px;
+        justify-content: center;
+        align-items:center ;
+        cursor:pointer;
+        background-color:grey;
+        border-radius:8px;
+        color:white;
+   border:none;
+      padding:5px;
+      margin-bottom:5px;
+      font-weight: 600;
+      }
+      
+      .headerWrapper .navbar-collapse{
+          flex-grow: inherit;
+      }
+   .header .pointer{
+    color: #000000;
+    font-weight: 500;
+}
+
+.headerWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  height: 59px;
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.03);
+  z-index: 10;
+  position: relative;
+}.pointer {
+  cursor: pointer;
+  color: #000000;
+  font-weight: 600;
+  margin-left:1%;
+  font-size: 20px;
+  font-family:sans-serif;
+  gap:0;
+}
+.pointer span{
+  color: #ffffff;
+  background: #0055FF;
+  padding: 5px 7px;
+  margin-left: 3px;
+  border-radius: 5px;
+}

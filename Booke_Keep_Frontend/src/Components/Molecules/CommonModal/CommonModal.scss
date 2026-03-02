@@ -1,0 +1,78 @@
+@use "../../../Assets/SCSS/main" as *;
+@use "../../../Assets/SCSS/abstracts/base.scss" as *;
+
+.common-modal {
+    &__content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      right: auto;
+      bottom: auto;
+      transform: translate(-50%, -50%);
+      padding: 2rem;
+      border-radius: 8px;
+      width: 90%;
+      max-width: 400px;
+      text-align: center;
+      background: $white-color;
+      outline: none;
+
+      h2{
+        font-size: 16px;
+        font-weight: $font-medium;
+        color: $black-color;
+        margin-bottom: 0rem;
+      }
+    }
+  
+    &__overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba($black-color, 0.5);
+      z-index: 10;
+    }
+  
+    &__footer {
+      margin-top: 1.5rem;
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      button{
+        padding: 10px 20px;
+        font-size: 14px;
+        &.blue-btn{
+          background: $blue-color-900;
+          color: $white-color;
+          border: 1px solid $blue-color-900;
+        }
+        &.outline-btn{
+          background: $white-color;
+          color: $grey-color-500;
+          border: 1px solid $grey-color-500;
+        }
+      }
+    }
+  
+    &__button {
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      border: none;
+      font-weight: 500;
+      cursor: pointer;
+      background-color: var(--primary);
+      color: var(--text-on-primary);
+  
+      &:first-child {
+        background-color: $grey-color-350;
+        color: $black-color;
+      }
+  
+      &:hover {
+        opacity: 0.9;
+      }
+    }
+  }
+  

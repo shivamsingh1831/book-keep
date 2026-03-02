@@ -1,0 +1,12 @@
+.env
+!.env.example
+myenv/
+alembic/
+*migrations*
+*__pycache__*
+invoice_images
+venv/
+*.log
+
+/home/bhavya/Book-Keep-AI/Book_Keep_Backend/myenv
+settings.json

@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Book Keep AI",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxsexhUd1NnBReMekmGGmo04QX7drD7Cz3FoiD7RmyubZwi/CivKVM3sFHn4MZkWg4Ot2u7SJ0EMR+kwPKlcMZNlRA5aLAR3F2G6Phf3uoOqZMSzrnX5n174Q9q5o4pgCzEO6SfRAnGqBpEvRmkrMy7PwmUXUClUep9ONJTRy/G4pQlhCu9Hex0AmYH72fQgtt9flCKLBlQjlHe1mCgOLs9N+ffS81ZxGnk6VF3HyrgpzqkxrBkHlesvsywBR1J+grLlWQu6Ab13hhyYXB2WMQjOmU4WYjeIis1iNT5PcRMbwFt/ZvlzIHimPoEyGkgsY3WrSZ8nWMVNK7bmqQ04qWwIDAQAB",
+  "version": "1.0",
+  "description": "Book Keep AI is a chrome extension that helps you manage your finances better.",
+  "action": {
+    "default_title": "Data Sync",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["storage", "scripting", "activeTab", "identity"],
+  "host_permissions": [
+    "http://*/*",
+    "https://bookkeepai-backend.projectlabs.in/*"
+  ]
+}

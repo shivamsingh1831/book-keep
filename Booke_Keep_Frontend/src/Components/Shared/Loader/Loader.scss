@@ -1,0 +1,16 @@
+@use "../../../Assets/SCSS/main.scss" as *;
+@use "../../../Assets/SCSS/abstracts/colors" as *;
+
+/* styles/progress-bar.css */
+#top-progress-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 4px !important;
+  background: $blue-color-900;
+  /* Tailwind blue-500 */
+  width: 0%;
+  z-index: 9999;
+  border-radius: 0px 10px 10px 0px;
+  transition: width 0.2s ease-out;
+}

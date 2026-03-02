@@ -1,0 +1,80 @@
+@use "../../../Assets/SCSS/abstracts/base" as *;
+@use "../../../Assets/SCSS/main" as *;
+
+
+.field-wrapper {
+  margin-bottom: 0;
+  background-color: $white-color;
+
+  &__title {
+    margin-bottom: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    background: $grey-color-250;
+    padding: 10px 16px;
+  }
+
+  &__content {
+    // Content styling (optional)
+    padding: 16px;
+    max-width: 90%;
+    margin: auto;
+  }
+  &:last-child{
+    margin-bottom: 0px !important;
+  }
+}
+
+
+.bottom-actions {
+  display: flex;
+  // gap: 10px;
+  width: 100%;
+  button {
+    &.back-btn {
+      border-radius: 8px;
+      font-size: 16px;
+      padding: 8px 16px;
+      color: $white-color;
+    }
+  }
+}
+
+.top-actions {
+  display: flex;
+  gap: 10px;
+
+  button {
+    &.back-btn {
+      border-radius: 8px;
+      font-size: 16px;
+      padding: 8px 16px;
+      color: $white-color;
+    }
+  }
+}
+
+.field-wrapper__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 0.5rem 0;
+}
+
+.field-wrapper__title {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+.field-wrapper__toggle {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0;
+  margin-left: 0.5rem;
+  display: flex;
+  align-items: center;
+}

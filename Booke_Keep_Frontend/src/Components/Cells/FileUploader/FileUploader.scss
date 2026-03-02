@@ -1,0 +1,152 @@
+@use '../../../Assets/SCSS/main' as *;
+@use '../../../Assets/SCSS/abstracts/base' as *;
+
+.loader-box {
+  p {
+    color: $white-color;
+    font-size: 18px;
+    font-weight: $font-regular;
+    margin: 0px;
+  }
+}
+.file-uploader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 500px;
+  margin: 0 auto;
+
+  @media screen and (max-width: 768px) {
+    max-width: 100%;
+    width: 85%;
+    margin: 0 auto;
+  }
+
+  .dropzone {
+    width: 100%;
+    border: 1px dashed $white-color;
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    text-align: center;
+    cursor: pointer;
+    background: transparent;
+    transition: 0.2s;
+
+    &:hover {
+      background-color: $blue-color-800;
+      border-color: $white-color;
+    }
+
+    p {
+      margin-top: 0.5rem;
+      color: $white-color;
+      font-size: 18px;
+      font-weight: $font-regular;
+
+      @media screen and (max-width: 768px) {
+        font-size: 14px;
+      }
+    }
+
+    small {
+      font-size: 1rem;
+      color: $white-color;
+    }
+
+    span {
+      font-size: 2rem;
+    }
+  }
+
+  .preview-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+
+    .preview-image {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid $grey-color-400;
+    }
+
+    .pdf-preview {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 1.1rem;
+
+      span {
+        font-size: 3rem;
+      }
+
+      p {
+        margin: 0.5rem 0 0;
+        word-break: break-word;
+        text-align: center;
+      }
+    }
+
+    .remove-btn {
+      background: $red-color-700;
+      color: $white-color;
+      border: none;
+      padding: 0.5rem 1.2rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: 0.2s;
+
+      &:hover {
+        background: $red-color-600;
+      }
+    }
+  }
+}
+
+.fileupload-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  flex-wrap: wrap;
+}
+
+.uploaded-btn {
+  width: 100%;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  .file-upload-btn {
+    border: 1px solid $white-color;
+    color: $white-color;
+    width: 100%;
+    font-weight: $font-medium;
+    max-width: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    transition: all 0.2s ease-in-out;
+
+    img {
+      max-width: 20px;
+      filter: brightness(0) saturate(100%) invert(100%) sepia(100%) saturate(0%)
+        hue-rotate(180deg);
+      transition: all 0.3s ease-in-out;
+    }
+    &:hover,
+    &:focus {
+      background-color: rgba($white-color, 1) !important;
+      border-color: $white-color !important;
+      color: $blue-color-900 !important;
+      img {
+        filter: unset;
+      }
+    }
+  }
+}

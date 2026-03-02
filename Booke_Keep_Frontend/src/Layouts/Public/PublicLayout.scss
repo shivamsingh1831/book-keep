@@ -1,0 +1,359 @@
+@use "../../Assets/SCSS/main" as *;
+@use "../../Assets/SCSS/abstracts/colors" as *;
+@use "../../Assets/SCSS/abstracts/fonts" as *;
+@use "../../Assets/SCSS/abstracts/variables" as *;
+
+html,
+body,
+#root {
+    height: 100%;
+}
+
+.header {
+    width: 100%;
+    background: $white-color;
+    // box-shadow: 0px 4px 10px rgb(0 0 0 / 3%);
+    border-bottom: 1px solid rgba($grey-color, 0.2);
+    z-index: 10;
+    position: relative;
+    height: 63px;
+    @media screen and (max-width:768px) {
+        height: auto;
+    }
+
+    .navbar {
+        background: none;
+        padding: 8px;
+
+        @media screen and (max-width:768px) {
+            padding: 8px 0px;
+        }
+
+        .navbar-brand {
+            color: $black-color;
+            font-weight: $font-medium;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+
+            @media screen and (max-width:768px) {
+                font-size: 14px;
+                margin: 0px;
+            }
+
+            span {
+                color: $white-color;
+                background: $blue-color-900;
+                padding: 2px 7px;
+                margin-left: 3px;
+                border-radius: 5px;
+            }
+        }
+
+        .sidebtns {
+            display: flex;
+            gap: 10px;
+
+            .btn {
+                &.bookademo {
+                    border: 1px solid currentColor;
+                    padding: 8px 16px;
+                    background: none;
+                    color: $blue-color-900;
+                    font-weight: $font-medium;
+                    font-size: 16px;
+                    white-space: nowrap;
+                    border-radius: 8px;
+
+                    img{
+                        max-width: 24px;
+                        filter: invert(21%) sepia(100%) saturate(5000%) hue-rotate(220deg) brightness(100%) contrast(105%)
+                    }
+
+                    @media screen and (max-width:768px) {
+                        padding: 5px 15px;
+                        font-size: 14px;
+                    }
+
+                    &:hover {
+                        background: $blue-color-900;
+                        color: $white-color;
+                        border-color: $blue-color-900;
+
+                        img {
+                            filter: invert(100%);
+                        }
+                    }
+                }
+
+                .btn-icon {
+                    width: 12px;
+                    height: 12px;
+                    display: inline-block;
+                }
+
+            }
+        }
+    }
+}
+
+.page-title {
+    width: 100%;
+    text-align: center;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    h1 {
+        font-size: 30px;
+        font-weight: $font-medium;
+        color: $black-color-900;
+        margin-bottom: 16px;
+
+        @media screen and (max-width:768px) {
+            font-size: 20px;
+        }
+    }
+}
+
+.file-uploader {
+    border-radius: 16px;
+    background: $blue-color-900;
+    padding: 10px;
+}
+
+.file-uploadbx,
+.upload-page {
+    width: 100%;
+    height: 100%;
+}
+
+.PublicLayout {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+
+    .content {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        flex: 1;
+    }
+}
+
+.upload-page {
+    width: 100%;
+    height: 100%;
+
+    .file-uploader {
+        .text-loader {
+            position: relative;
+            height: 197px;
+
+            &__spinner {
+                border-top-color: $white-color !important;
+            }
+        }
+    }
+}
+
+
+.fileupload-main {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.field-titlebx {
+    position: relative;
+    cursor: pointer;
+
+    .field-wrapper__toggle {
+        position: absolute;
+        right: 0px;
+        top: 1px;
+        height: 40px;
+        width: 50px;
+        align-items: center;
+        justify-content: center;
+
+        img,
+        svg {
+            width: 25px;
+            height: 25px;
+        }
+    }
+}
+
+.sidebar {
+    position: fixed;
+    z-index: 999;
+    left: 0px;
+    width: $sidebar-width;
+    @media screen and (max-width:1024px) {
+        display: none;
+        margin: auto;
+    }
+
+    .sidebar {
+        width: 100%;
+        max-width: $sidebar-width;
+    }
+
+    .toggle-nav {
+        position: absolute;
+        right: -12px;
+        top: 18px;
+        z-index: 1000;
+        height: 25px;
+        width: 25px;
+        padding: 0px !important;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50px;
+        transform: rotate(-180deg);
+        background: $grey-color;
+    }
+
+    .brand-logo {
+        display: block;
+    }
+
+    .brand-logo-mobile {
+        display: none;
+    }
+
+    &.close {
+        width: $sidebar-width-mobile;
+
+        .sidebar {
+            width: 100%;
+            max-width: $sidebar-width-mobile;
+        }
+
+        .toggle-nav{
+            transform: rotate(0deg);
+        }
+
+        .brand-logo {
+            display: none;
+        }
+
+        .brand-logo-mobile {
+            display: block;
+        }
+    }
+
+    .brand-logo {
+        border-bottom: 1px solid rgba($grey-color, 0.2);
+        padding: 0 20px 15px;
+        margin: 0 -15px;
+        font-size: 20px;
+        font-weight: $font-bold;
+
+        span {
+            background: $blue-color-900;
+            color: rgba($white-color, 1);
+            padding: 5px 6px;
+            border-radius: 3px;
+            margin-left: 5px;
+        }
+
+        &-mobile {
+            text-align: center;
+            font-weight: $font-bold;
+            border-bottom: 1px solid rgba($grey-color, 0.2);
+            padding: 0 20px 15px;
+            margin: 0 -15px;
+            font-size: 20px;
+            font-weight: $font-bold;
+
+            span {
+                background: $blue-color-900;
+                color: rgba($white-color, 1);
+                padding: 5px 10px;
+                border-radius: 3px;
+                margin-left: 0px;
+            }
+        }
+    }
+
+    .nav {
+        margin-top: 20px;
+    }
+
+    .nav-link {
+        color: $black-color;
+        border: 1px solid rgba($grey-color, 0.1);
+        border-radius: 5px;
+        transition: all 0.2s ease;
+        width: 100%;
+        font-family: $font-ubuntu;
+        font-size: 14px;
+        font-weight: $font-medium;
+        &.active{
+            background: rgba($blue-color-900, 0.1);
+        }
+
+        &:hover {
+            background-color: rgba($white-color, 0.8);
+        }
+
+        .active {
+            background-color: rgba($white-color, 0.9);
+            font-weight: 500;
+        }
+        i{
+            svg,img{
+                max-width: 30px;
+            }
+        }
+    }
+    &.close{
+        .nav-link {
+            padding-inline:0px ;
+            font-size: 0px;
+            min-height: 39px;
+            align-items: center !important;
+            gap: 0px !important;
+            i{
+                margin: auto;
+            }
+        }
+    }
+}
+
+
+body:has(.sidebar) .PublicLayout {
+    margin-left: $sidebar-width;
+}
+
+body:has(.sidebar.close) .PublicLayout {
+    margin-left: $sidebar-width-mobile;
+    @media screen and (max-width:1024px) {
+        margin: 0px;
+    }
+}
+
+.brand-name{
+    display: none;
+    font-size: 20px;
+    font-weight: 600;
+    
+    span{
+        background: rgba($blue-color-900, 1);
+        color: rgba($white-color, 1);
+        padding: 5px 10px;
+        border-radius: 3px;
+        margin-left: 5px;
+    }
+    @media screen and (max-width:1024px) {
+        display: block;
+    }
+}

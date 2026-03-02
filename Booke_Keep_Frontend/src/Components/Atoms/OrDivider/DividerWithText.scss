@@ -1,0 +1,34 @@
+@use "../../../Assets/SCSS/main" as *;
+@use "../../../Assets/SCSS/abstracts/base" as *;
+
+.common-divider {
+    &__divider {
+      position: relative;
+      width: 100%;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 10px 0;
+  
+      &::before {
+        content: "";
+        top: 50%;
+        width: 100%;
+        position: absolute;
+        height: 2px;
+        background-color: $grey-color-400;
+      }
+  
+      &-text {
+        font-size: 12px;
+        padding: 5px 30px;
+        color: $grey-color-500;
+        position: relative;
+        top: -2px;
+        background: $white-color;
+        z-index: 2;
+      }
+    }
+  }
+  

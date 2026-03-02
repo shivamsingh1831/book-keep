@@ -1,0 +1,1 @@
+export const BANK_NAMES = ['YES BANK', 'HDFC BANK', 'ICICI BANK', 'AXIS BANK'];

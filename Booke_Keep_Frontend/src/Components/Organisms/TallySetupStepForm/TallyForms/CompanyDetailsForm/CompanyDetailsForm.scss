@@ -1,0 +1,12 @@
+@use "../../../../../Assets/SCSS/abstracts/base.scss" as *;
+
+.backWrap {
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    color: $grey-dark-color-300;
+    > span {
+        line-height: normal;
+    }
+}

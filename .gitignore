@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env/
+# Docker
+.dockerignore
+db_data/
+*.log
+
+# VS Code (ignore local editor configs)
+.vscode/*
+!.vscode/extensions.json
+
+# Node/Frontend
+Booke_Keep_Frontend/node_modules/
+Booke_Keep_Frontend/dist/
+
+# Environment
+.env
+.env.*
+
+# OS
+.DS_Store
+
+# Zip/Backup
+*.zip
+*.bak
+
+# Coverage/Test
+.coverage
+htmlcov/
+
+# IDE/Editor
+.husky/
+
+# Scanner/SonarQube
+.scannerwork/
+
+# Docker Compose override
+compose.debug.yaml
+compose.yaml
+
+# Existing ignores
+package-lock.json
+node_modules/
+.env*
+.dist*
+.build*

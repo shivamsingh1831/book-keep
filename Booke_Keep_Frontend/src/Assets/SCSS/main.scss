@@ -1,0 +1,43 @@
+@use '../SCSS/abstracts/base' as *;
+
+body {
+  font-family: $font-ubuntu;
+  background: $body-bg;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span,
+p {
+  font-family: $font-ubuntu;
+}
+/* Firefox */
+* {
+  // scrollbar-width: thin; /* Options: auto, thin, none */
+  // scrollbar-color: rgba($blue-color-900, 0.8) transparent; /* thumb and track */
+}
+/* Works on Chrome, Edge, and Safari */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px; /* Width of the scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: transparent; /* Track color */
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: $blue-color-900; /* Thumb color */
+  border-radius: 6px;
+  border: 10px solid transparent; /* Space around thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: $blue-color-800;
+}
+

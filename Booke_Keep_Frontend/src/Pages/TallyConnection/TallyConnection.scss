@@ -1,0 +1,105 @@
+@use '../../Assets/SCSS/abstracts/base.scss' as *;
+@use '../../Assets/SCSS/main.scss' as *;
+
+.connection-error {
+  padding: 1rem;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid;
+
+  p {
+    margin-bottom: 0px;
+    font-size: 12px;
+  }
+
+  &.success {
+    background-color: $green-color-100;
+    color: $green-color-1000;
+    border-color: $green-color-900;
+  }
+
+  &.error {
+    background-color: $red-color-100;
+    color: $red-color-900;
+    border-color: $red-color-900;
+  }
+}
+
+.company-dropdown {
+  font-size: 14px;
+  width: 100%;
+  font-weight: 500;
+  color: $grey-dark-color-200;
+}
+
+.react-select-box {
+  min-width: 200px;
+  @media screen and (max-width: 768px) {
+    min-width: unset;
+  }
+  .select {
+    &__control {
+      width: 100%;
+      border-color: rgba($input-border-color, 1);
+      border-radius: 0.5rem;
+    }
+    &__single-value {
+      font-size: 12px;
+      color: $black-color-700;
+      font-weight: normal;
+    }
+    &__value-container {
+      padding-inline: 1rem;
+    }
+    &__menu {
+      padding: 5px;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      &-list {
+        padding: 0px;
+      }
+    }
+    &__option {
+      font-weight: normal;
+      font-size: 12px;
+      border-radius: 0.5rem;
+      color: $black-color-700;
+      margin-bottom: 3px;
+      &--is-focused,
+      &--is-selected {
+        background: $blue-color-700;
+        color: $white-color;
+        cursor: pointer;
+      }
+    }
+  }
+
+  .select__input {
+    min-height: 32px !important;
+  }
+  .select__control--is-focused,
+  .select__control--is-selected {
+    border-color: rgba($black-color-700, 0.3) !important;
+    box-shadow: none;
+  }
+}
+
+.sidebtns {
+  @media screen and (max-width: 480px) {
+    flex-direction: column;
+  }
+  .react-select-box {
+    @media screen and (max-width: 768px) {
+      .select__input {
+        min-height: unset !important;
+      }
+    }
+  }
+}
+
+.buttons-header {
+  display: flex;
+  gap: 10px;
+
+} 

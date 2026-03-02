@@ -1,0 +1,282 @@
+@use '../../../Assets/SCSS/main' as *;
+@use '../../../Assets/SCSS/abstracts/base' as *;
+
+.file-previewer-image {
+  width: 100%;
+  max-height: 400px;
+}
+
+.file-previewer-pdf {
+  width: 100%;
+  height: 100%;
+  height: auto;
+  aspect-ratio: 1.414 / 1; // For A4
+  border: none;
+  object-fit: contain;
+}
+
+.file-previewer-canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 100%;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+
+.file-previewer-canvas:active {
+  cursor: grabbing;
+}
+
+.pdf-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  width: 100%;
+}
+
+.pdf-document {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+
+  .react-pdf__Document {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .react-pdf__Page {
+    margin: 0;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    background-color: white;
+
+    canvas {
+      border-radius: 10px;
+      touch-action: none;
+      user-select: none;
+      cursor: grab;
+      height: 100% !important;
+      width: 100% !important;
+
+      &:active {
+        cursor: grabbing;
+      }
+    }
+  }
+
+  .react-pdf__Page__textContent {
+    display: none;
+  }
+
+  .react-pdf__Page__annotations {
+    display: none;
+  }
+}
+
+.loading-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-size: 16px;
+}
+
+.error-message {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-size: 16px;
+  color: $red-color-800;
+  background: rgba($red-color-800, 0.1);
+  border-radius: 8px;
+  border: 1px solid rgba($red-color-800, 0.3);
+  text-align: center;
+}
+
+.pdf-navigation {
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  right: 0px;
+  margin: auto;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 0px;
+  z-index: 1;
+  width: 100%;
+  justify-content: center;
+
+  .page-info {
+    font-size: 14px;
+    font-weight: 500;
+    color: $grey-color-700;
+    min-width: 180px;
+    text-align: center;
+    position: relative;
+    top: -35px;
+    strong {
+      background: $white-color;
+      border-radius: 10px;
+      padding: 5px;
+    }
+  }
+}
+
+.file-previewbx {
+  position: relative;
+}
+
+.zoom-wrapper {
+  width: auto !important;
+  height: 100% !important;
+
+  .react-transform-component.transform-component-module_content__FBWxo {
+    width: 100%;
+  }
+}
+
+.zoom-controls {
+  position: absolute;
+  margin: auto;
+  top: auto;
+  bottom: 20px;
+  align-items: center;
+  display: flex;
+  width: calc(100%);
+  justify-content: center;
+  gap: 10px;
+  z-index: 2;
+
+  button {
+    background: $grey-color-300;
+    align-items: center;
+    justify-self: center;
+    display: flex;
+    font-size: 16px;
+    line-height: initial;
+    height: 30px;
+    padding: 0px;
+    width: 30px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+
+    img {
+      height: 16px !important;
+      width: 16px !important;
+      min-height: 16px !important;
+      min-width: 16px !important;
+      background: transparent !important;
+    }
+
+    &:disabled {
+      pointer-events: none;
+    }
+
+    &:hover {
+      background: $grey-color-400;
+      border: 1px solid rgba($grey-color-400, 0.5);
+    }
+
+    &.button-reset {
+      // background: $black-color;
+      background: rgba($blue-color-800, 1);
+      color: $white-color;
+
+      &:disabled {
+        // background: rgba($black-color, 0.5);
+        background: rgba($blue-color-800, 0.5);
+      }
+    }
+
+    &.button-zoomin {
+      background: rgba($blue-color-800, 1);
+      color: $white-color;
+
+      &:disabled {
+        background: rgba($blue-color-800, 0.5);
+      }
+    }
+
+    &.button-zoomout {
+      background: rgba($red-color-800, 1);
+      color: $white-color;
+
+      &:disabled {
+        background: rgba($red-color-800, 0.5);
+      }
+    }
+  }
+}
+
+.nav-button {
+  background: $blue-color-800;
+  color: $white-color;
+  border: none;
+  padding: 5px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover:not(:disabled) {
+    background: rgba($blue-color-800, 10%);
+    border: none;
+  }
+
+  &:disabled {
+    background: $grey-color-400;
+    cursor: not-allowed;
+    transform: none;
+  }
+  &.prevbtn,
+  &.nextbtn {
+    background: $blue-color-800;
+    img{
+        height: 13px !important;
+        width: 12px !important;
+        min-width: unset !important;
+        min-height: unset !important;
+    }
+    &:disabled{
+      background: $grey-color-400;
+      cursor: not-allowed;
+      transform: none;
+    }
+  }
+  &.nextbtn{
+    img{
+      transform: rotate(180deg);
+    }    
+  }
+}
+
+.invoice-title{
+  font-size: 20px;
+  font-weight: $font-medium;
+  margin-bottom: 0px;
+}
+.invoice-preview.resizable {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: white;
+  z-index: 1000;
+  padding: 1rem;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  overflow: auto;
+}

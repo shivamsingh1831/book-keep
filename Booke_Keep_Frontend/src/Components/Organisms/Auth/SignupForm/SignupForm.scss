@@ -1,0 +1,86 @@
+@use "../../../../Assets/SCSS/main" as *;
+@use "../../../../Assets/SCSS/abstracts/base.scss" as *;
+
+.signup-form {
+
+  &__secondary-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0px;
+
+    &__divider {
+      width: 100%;
+      border: none;
+      border-top: 1px solid $input-border-color;
+      margin: 1.5rem 0;
+    }
+    
+    &__signup-prompt {
+      margin-top: 1.5rem;
+      font-size: 0.95rem;
+      color: #555;
+
+      span {
+        margin-right: 0.25rem;
+      }
+    }
+
+    &__signup-button {
+      background: none;
+      border: none;
+      color: $blue-color-900;
+      font-weight: 500;
+      cursor: pointer;
+      padding: 0;
+
+      &:hover {
+        text-decoration: underline;
+      }
+
+      &:focus {
+        outline: none;
+      }
+    }
+  }
+ 
+  
+  &__google-signin {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: $white-color;
+    color: $black-color;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: $font-medium;
+    cursor: pointer;
+    gap: 8px;
+    transition: background-color 0.2s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba($grey-color-500, 0.2);
+
+    &:hover {
+      background-color: rgba($blue-color-900, 0.2);
+      border-color: rgba($blue-color-900, 0.1);
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+
+  &__signup-button{
+    background: none;
+    border: none;
+    padding: 0px;
+    color: $blue-color-900;
+    &:hover{
+      border: none;
+      text-decoration: underline;
+      color: $blue-color-900;
+    }
+  }
+
+}

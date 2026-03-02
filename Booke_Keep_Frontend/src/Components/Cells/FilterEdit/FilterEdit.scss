@@ -1,0 +1,52 @@
+@use "../../../Assets/SCSS/main.scss" as *;
+@use "../../../Assets/SCSS/abstracts/base.scss" as *;
+@use "../../../Assets/SCSS/abstracts/colors.scss" as *;
+
+.filter-edit-content {
+  background-color: $white-color;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 40px rgba($black-color, 0.05);
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  right: 0px;
+  left: auto;
+  top: 50px;
+  gap: 5px;
+
+  .search-label,
+  .status-label {
+    font-weight: $font-bold; 
+    color: rgba($black-color, 1);
+    font-size: 16px;
+  }
+
+  .search-result,
+  .status-result {
+    background-color: $placeholder-color;  
+    color: $white-color;
+    font-weight: $font-medium;
+    border-radius: 5px;
+    display: inline-block;
+    width: fit-content;
+    font-size: 14px;
+    padding: 5px 12px;
+  }
+
+  .apply-filters-btn {
+    margin-top: 0.5rem; 
+    color: $white-color;
+    border: none;
+    background: $blue-color-800;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+
+    &:hover {
+      background: $blue-color-900;
+    }
+  }
+}

@@ -1,0 +1,59 @@
+@use "../../../Assets/SCSS/main" as *;
+@use "../../../Assets/SCSS/abstracts/colors" as *;
+@use "../../../Assets/SCSS/abstracts/variables" as *;
+
+.nav-links {
+  a {
+    margin: 0 10px;
+    color: $grey-color;
+    font-size: 16px;
+
+    &.active {
+      color: $black-color;
+    }
+  }
+
+  .bookademo {
+    background: $blue-color-900;
+    color: $white-color;
+    border: $none;
+    padding: 15px 30px;
+  }
+}
+
+.headerWrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  @media screen and (max-width: 768px) {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-width: 85%;
+    margin: 0 auto;
+  }
+}
+
+.headerWrapper .navbar-collapse{
+    flex-grow: inherit;
+}
+.sidebtns {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0px;
+
+  @media screen and (max-width: 768px) {
+    width: 100%;
+    margin: 0px 0 0 0;
+  }
+}
+
+.action-buttons {
+    width: 100%;
+    display: flex;
+    gap: 15px;
+    justify-content: space-between;
+    align-items: center;
+}
